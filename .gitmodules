@@ -1,0 +1,4 @@
+[submodule "upstream/sub2api"]
+	path = upstream/sub2api
+	url = https://github.com/Wei-Shaw/sub2api.git
+	branch = main

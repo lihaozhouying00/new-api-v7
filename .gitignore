@@ -1,0 +1,26 @@
+# Local runtime configuration
+deploy/env/env.shared
+deploy/env/env.node
+deploy/.env
+*.local
+
+# Secrets and generated artifacts
+*.key
+*.pem
+*.p12
+*.env
+secrets/
+backups/
+exports/
+logs/
+
+# Docker and database data
+deploy/data/
+postgres-data/
+redis-data/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

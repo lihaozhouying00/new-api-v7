@@ -1,0 +1,12 @@
+name: sub2api
+repository: https://github.com/Wei-Shaw/sub2api.git
+branch: main
+commit: dbc8ae658cfc1c012160752582925e45115e2f3a
+retrieved_at: 2026-05-09 Asia/Shanghai
+local_path: upstream/sub2api
+license: LGPL-3.0
+
+policy:
+  production_must_pin_image_or_commit: true
+  production_must_not_use_latest_tag: true
+  local_patches_path: patches
